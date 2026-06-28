@@ -1,1 +1,8 @@
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#000;color:#fff;font-family:Arial,sans-serif}.hero img,.panel img{display:block;width:100%;height:auto}.panel{padding:10px 0}.panel img{border-radius:18px;opacity:0;transform:translateY(30px);transition:.6s}.panel img.show{opacity:1;transform:none}.contacts{padding:40px 20px;text-align:center}.contacts h2{color:#ff8c00}.btn{display:block;max-width:360px;margin:14px auto;padding:16px;border:2px solid #ff8c00;border-radius:14px;color:#fff;text-decoration:none;font-weight:700;transition:.2s}.btn:hover{background:#ff8c00;color:#000}#topBtn{position:fixed;right:20px;bottom:20px;width:52px;height:52px;border:none;border-radius:50%;background:#ff8c00;color:#000;font-size:24px;cursor:pointer;box-shadow:0 4px 15px rgba(0,0,0,.5)}
+
+body{margin:0;background:#000;font-family:Arial,sans-serif;color:#fff}
+.wrap{max-width:480px;margin:auto}
+.card{display:block;width:100%;height:auto}
+.contact{padding:30px 16px;text-align:center}
+.btn{display:block;margin:12px auto;padding:16px;border:2px solid #ff8c00;border-radius:14px;color:#fff;text-decoration:none;font-weight:bold}
+.btn:hover{background:#ff8c00;color:#000}
+#top{position:fixed;right:16px;bottom:16px;width:48px;height:48px;border:none;border-radius:50%;background:#ff8c00;font-size:22px;cursor:pointer}

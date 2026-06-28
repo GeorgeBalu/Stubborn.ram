@@ -1,1 +1,1 @@
-const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('show')}),{threshold:.15});document.querySelectorAll('.panel img').forEach(i=>io.observe(i));topBtn.onclick=()=>scrollTo({top:0,behavior:'smooth'});
+document.getElementById('top').onclick=()=>window.scrollTo({top:0,behavior:'smooth'});
